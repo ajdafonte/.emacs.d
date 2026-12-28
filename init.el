@@ -43,8 +43,8 @@ There are two things you can do about this warning:
  '(package-selected-packages
    '(exec-path-from-shell flycheck-plantuml flycheck-yamllint
                           google-translate indent-tools json-mode jwt
-                          logview request sqlup-mode use-package
-                          uuidgen xml-format yaml-mode)))
+                          logview request sqlup-mode uuidgen
+                          xml-format yaml-mode)))
 
 (unless (seq-every-p #'package-installed-p package-selected-packages)
   (package-refresh-contents)
