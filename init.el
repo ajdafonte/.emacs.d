@@ -5,6 +5,8 @@
 ;;                               ;;
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 
+(setq native-comp-async-report-warnings-errors 'silent)
+
 ;; Setup MELPA
 ;; from: http://melpa.milkbox.net/#/getting-started
 (require 'package)
