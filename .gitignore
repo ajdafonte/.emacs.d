@@ -3,6 +3,7 @@ ido.last
 /server/
 /request/
 /auto-save-list/
+/elpa/
 /eln-cache/
 /eshell/
 /.idea/
