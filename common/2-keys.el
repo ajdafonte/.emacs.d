@@ -18,10 +18,6 @@
 (global-set-key (kbd "RET") 'newline-and-indent)
 (global-set-key (kbd "<C-return>") 'newline-without-break-of-line)
 
-;; 
-(global-set-key [C-down] 'search-mod-date-forward)
-(global-set-key [C-up] 'search-mod-date-backward)
-
 ;;
 (global-set-key (kbd "C-c r") 'revert-buffer)
 
@@ -35,23 +31,6 @@
 
 ;; Key bindings - functions
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-
-;; Search forward modification date.
-(defun search-mod-date-forward ()
-  (interactive)
-  (if (search-forward *default-mod-date* nil t)
-      (forward-line 2)
-      (message "Modification date %s not found forward in buffer."
-        *default-mod-date*)))
- 
-
-;;; Search backward modification date.
-(defun search-mod-date-backward ()
-  (interactive)
-  (unless (search-backward *default-mod-date* nil t)
-    (message "Modification date %s not found backward in buffer."
-      *default-mod-date*)))
-
 
 ;; from: https://gitorious.org/gnu-emacs-config/mainline/blobs/a3fe6e69d9a752ef094448bfdf1794ce39916f4d/dotemacs.el
 (defun comment-or-uncomment-region-or-line ()
