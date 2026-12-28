@@ -22,13 +22,9 @@
 
 
 ;; ORG-MODE
-;; from: http://orgmode.org/elpa.html
-(require 'package)
-(add-to-list 'package-archives '("org" . "http://orgmode.org/elpa/") t)
-
 (use-package org
   :mode (("\\.org$" . org-mode))
-  :ensure org-plus-contrib
+  :ensure nil
   :config
   (progn
     ;; REF: http://orgmode.org/worg/org-tutorials/orgtutorial_dto.html
