@@ -3,3 +3,10 @@ ido.last
 /server/
 /request/
 /auto-save-list/
+/eln-cache/
+/eshell/
+/.idea/
+# Emacs auto-save files (#file#), escaped because a leading # starts a comment
+\#*#
+# Emacs lock files (.#file), created while a buffer has unsaved changes
+.#*
