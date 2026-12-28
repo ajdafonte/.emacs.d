@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 ;;; package --- macOS specific emacs libs configs
 
 ;;; Commentary:

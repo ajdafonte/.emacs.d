@@ -1,4 +1,4 @@
-;;; ample-zen-theme.el --- AmpleZen Theme for Emacs 24
+;;; ample-zen-theme.el --- AmpleZen Theme for Emacs 24  -*- lexical-binding: t; -*-
 
 ;; Filename: ample-zen-theme.el
 ;; Description: A Calm and Low Contract Dark Theme for Emacs 24
