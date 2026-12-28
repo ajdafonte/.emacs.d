@@ -34,6 +34,21 @@ There are two things you can do about this warning:
 ;; You may delete these explanatory comments.
 (package-initialize)
 
+(custom-set-variables
+ ;; custom-set-variables was added by Custom.
+ ;; If you edit it by hand, you could mess it up, so be careful.
+ ;; Your init file should contain only one such instance.
+ ;; If there is more than one, they won't work right.
+ '(package-selected-packages
+   '(exec-path-from-shell flycheck-plantuml flycheck-yamllint
+                          google-translate indent-tools json-mode jwt
+                          logview request sqlup-mode use-package
+                          uuidgen xml-format yaml-mode)))
+
+(unless (seq-every-p #'package-installed-p package-selected-packages)
+  (package-refresh-contents)
+  (package-install-selected-packages t))
+
 ;; exec-path-from-shell
 ;; A GNU Emacs library to ensure environment variables inside Emacs look the same as in the user's shell.
 ;; used for flycheck configuration
@@ -126,16 +141,6 @@ There are two things you can do about this warning:
 
 
 
-(custom-set-variables
- ;; custom-set-variables was added by Custom.
- ;; If you edit it by hand, you could mess it up, so be careful.
- ;; Your init file should contain only one such instance.
- ;; If there is more than one, they won't work right.
- '(package-selected-packages
-   '(exec-path-from-shell flycheck-plantuml flycheck-yamllint
-                          google-translate indent-tools json-mode jwt
-                          logview request sqlup-mode use-package
-                          uuidgen xml-format yaml-mode)))
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
  ;; If you edit it by hand, you could mess it up, so be careful.
