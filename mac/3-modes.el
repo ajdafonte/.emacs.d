@@ -54,7 +54,7 @@
                                 (list (expand-file-name file data-directory))))))))
 
 ;; ORG mode - add default clock sound
-(setq org-clock-sound "~/Downloads/ding.wav")
+(setq org-clock-sound "~/personal/ding-cartoon.mp3")
 
 
 
