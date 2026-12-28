@@ -38,7 +38,6 @@
 
 ;; (setq sql-mysql-login-params
 ;;       '((user :default "caires")
-;;         (password :default "fcporto*10")
 ;;         (database :default "menagerie")
 ;;         (server :default "localhost")
 ;;         (port :default 3306)))
