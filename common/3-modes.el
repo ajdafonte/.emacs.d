@@ -36,11 +36,13 @@
     
     ;; Catching invisible edits
     ;; REF:: http://orgmode.org/manual/Catching-invisible-edits.html#Catching-invisible-edits
-    (setq org-catch-invisible-edits t)
+    (setq org-fold-catch-invisible-edits t)
 
     ;; In Emacs 23, shift-selection-mode is on by default, meaning that cursor motions combined with the shift key should start or enlarge regions. This conflicts with the use of S-<cursor> commands in Org to change timestamps, TODO keywords, priorities, and item bullet types if the cursor is at such a location. 
 ;; from: http://orgmode.org/manual/Conflicts.html
     (setq org-support-shift-select t)
+
+    (require 'org-tempo)
     ))
 
 ;; IDO-MODE
