@@ -43,6 +43,8 @@
     (setq org-support-shift-select t)
 
     (require 'org-tempo)
+
+    (add-to-list 'org-file-apps '("\\.\\(xlsx?\\|jpe?g\\|png\\|gif\\)\\'" . default))
     ))
 
 ;; IDO-MODE
@@ -67,3 +69,9 @@
 ;; Request.el -- Easy HTTP request for Emacs Lisp
 ;; from: https://github.com/tkf/emacs-request
 (use-package request)
+
+(use-package plantuml-mode
+  :mode "\\.puml\\'"
+  :custom (plantuml-default-exec-mode 'executable))
+
+(add-to-list 'auto-mode-alist '("\\.err\\'" . text-mode))
